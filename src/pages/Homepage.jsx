@@ -3,12 +3,14 @@ import React from 'react'
 
 const Homepage = () => {
   return (
-    <div>
-        <div className='text-blue-700 text-5xl'>Homepage</div>
+    <div className='bg-red-500 m-20 px-50 py-20'>
 
-        <a href="/about"> About </a>
+      <div className='bg-amber-400 m-20 px-50 py-20 text-5xl font-extrabold text-white text-center'>
 
-        <Download />
+        Hello
+        
+      </div>
+      
     </div>
   )
 }
